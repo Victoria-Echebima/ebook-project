@@ -1,0 +1,203 @@
+PROMPTS USED IN GENERATING E-BOOK 
+TITLE: Artificial Intelligence for Nurses:
+A Practical Guide to Using AI, Advancing Your Career, and Thriving in Modern Healthcare 
+
+
+Prompt 1: Hello chatgpt, I am new to writing and I am interested in writing and publishing an E-book for nurses and other healthcare professionals that may benefit for it. The title of the e-book should be "AI for Nurses: A Practical Guide to Using Artificial Intelligence in Modern Healthcare". It will be a five chapter book and I want you to walk me through the process like I'm a five year old. 
+Let us generate this chapter by chapter and let the e-book be friendly and interesting.
+Use the best writing tool suitable for amazon e-books. Use bullet points where appropriate and remember let us do this chapter by chapter. 
+
+
+Prompt 2: Let us start with chapter 1
+Also include the following as a guide
+What Artificial Intelligence is (in simple terms)
+Types of AI used in healthcare
+How AI is transforming hospitals and clinics
+Common myths about AI
+Will AI replace nurses?
+The benefits and limitations of AI
+AI ethics, patient privacy, and confidentiality
+How to use AI responsibly as a healthcare professional
+Chapter Extras
+AI terminology glossary
+"Myth vs. Fact" section
+End-of-chapter knowledge check
+Key takeaways
+
+Prompt 3: Perform a professional editorial pass to make the manuscript more engaging and polished for Amazon KDP publication
+
+Prompt 4: Include all the above improvements and return a complete updated version of chapter 1
+
+Prompt 5: Let us write about the second part of part 3 
+How to Use AI Responsibly
+Best practices
+Do's and Don'ts
+Common mistakes to avoid
+Real nursing scenario
+
+Prompt 6: let us write about the last part of part 3 
+
+Chapter Extras
+
+AI Terminology Glossary
+Prompt Lab (10 ready-to-use prompts for nurses)
+Myth vs. Fact Review
+Chapter-at-a-Glance Summary
+Reflection Questions
+Knowledge Check (10 questions)
+Key Takeaways
+Preview of Chapter 2
+
+Prompt 7:.Let us write about chapter 2 of our e-book. This is a reminder of what chapter 2 would entail
+Chapter 2. Create a balanced chapter with the requirements below
+
+AI Tools Every Nurse Should Know
+
+Topics
+
+Generative AI
+Clinical AI
+Documentation assistants
+Medical imaging AI
+Wearable devices
+Virtual nursing assistants
+Translation AI
+Patient education tools
+
+Include practical examples.
+
+Practical Ways Nurses Can Use AI Every Day (8,000–9,000 words)
+What you'll cover
+Using AI to explain diseases in simple language
+Creating patient education materials
+Organizing study notes
+Summarizing clinical guidelines
+Brainstorming health promotion ideas
+Preparing presentations
+Supporting continuing professional development
+AI for time management and productivity
+Safe approaches to documentation assistance (without exposing patient data)
+Featured AI tools
+ChatGPT
+Claude
+Google Gemini
+Microsoft Copilot
+Perplexity
+Chapter Extras
+50 copy-and-paste prompts
+Real nursing examples
+"Avoid These Mistakes" section
+Productivity checklist
+
+Prompt 8: Let us create chapter 2 part 1: Introduction, opening story, learning objectives, and "Meet Your AI Toolkit" (ChatGPT, Claude, Gemini, Copilot, Perplexity).
+
+Prompt 9: Part 2: Practical daily uses (explaining diseases, patient education, study notes, clinical guidelines).
+
+Prompt 10: Part 3: Presentations, continuing professional development, productivity, and documentation assistance.
+
+Prompt 11: Part 4: Clinical AI, medical imaging AI, wearables, virtual nursing assistants, translation AI, and patient education tools.
+
+Prompt 12: part 5 : Chapter Extras (50 prompts, nursing scenarios, "Avoid These Mistakes," productivity checklist, reflection questions, knowledge check, key takeaways, and preview of Chapter 3).
+Please keep this very brief and concise as chapter 2 is already lenghty
+
+prompt 13: Let us write chapter 3 of our e-book. This is a reminder of what the chapter should entail. 
+Using AI Safely in Daily Nursing Practice
+
+Topics
+
+Writing reports
+Creating patient education materials
+Shift handovers
+Research
+Learning new procedures
+Time management
+Ethical considerations
+Privacy and confidentiality
+AI mistakes
+
+Include step-by-step examples.
+
+Prompt 14:  chapter 4 Part 1 – The Future of Nursing in an AI World (2,500–3,000 words)
+
+Introduce:
+
+How healthcare is changing
+AI-assisted hospitals
+Predictive analytics
+Clinical decision support
+Robotics
+Wearables
+Remote patient monitoring
+Virtual nursing
+Digital twins
+Precision medicine
+
+prompt 15:  chapter 4 Part 2: Career Opportunities in AI and Healthcare Technology (including career progression, transition pathways, and salary guidance). 
+This becomes the heart of the chapter. Take this example 
+Nursing Informatics
+What it is
+Daily responsibilities
+Skills needed
+Career progression
+Typical employers
+Salary overview (explained in ranges rather than exact figures, since salaries vary by country)
+
+Health Informatics Data Analyst
+
+For every career include the same reader-friendly format:
+
+What the role involves
+Typical responsibilities
+Why nurses are a good fit
+Skills required
+Suggested certifications
+Career progression
+Salary outlook (global perspective)
+How to transition from bedside nursing
+
+This consistency makes the chapter much easier to follow.
+
+prompt 16: chapter 4 Part 3 – Preparing for the Future (2,500–3,000 words) 
+Cover:
+AI certifications
+Recommended online learning platforms
+Building a professional portfolio
+Networking
+LinkedIn optimization
+Developing digital skills
+Continuing professional development
+Future workplace trends
+Chapter Extras
+Career roadmap
+Reflection questions
+Knowledge check
+Key takeaways
+Preview of Chapter 5
+
+prompt 17: Let us build the final chapter- chapter 5. Keep it brief and straight to the point
+Putting AI into Practice
+
+Topics
+
+Daily workflow examples
+AI toolkit
+Recommended apps
+30-day learning plan
+Resources
+Final encouragemen
+
+prompt 18: Thank you very much chatgpt for your assistance in creating the e-book. Here is the entire e-book from chapter 1-5. Let us do phase 2 which includes the professional editing
+https://docs.google.com/document/d/1rZJsWlEoQa9D7qqUDrjLZWMkVV-fbBEBU3gKyifH2Nc/edit?tab=t.0
+
+prompt 19: Hello claude, I have just written an e-book but i need help with some finishing touches which include the following. Apply professional 6" × 9" KDP paperback formatting throughout the entire book.
+
+* Use consistent heading styles, fonts, spacing, and page breaks.
+* Design chapter opening pages.
+* Add professionally styled callout boxes (Pro Tips, Clinical Scenarios, Prompt Labs, Common Mistakes, etc.).
+* Redesign all tables with a consistent professional style.
+* Format checklists, knowledge checks, and key takeaways.
+* Create a clickable table of contents (where appropriate for Word).
+* Format headers, footers, and page numbering for print.
+* Apply consistent margins and typography suitable for KDP.
+* Ensure widows/orphans and page breaks are handled properly.
+* Return the fully formatted `.docx` ready for final review before uploading to Amazon KDP.
